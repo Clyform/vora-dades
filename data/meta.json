@@ -1,5 +1,6 @@
 {
-  "generatedAt": "2026-11-29T12:19:37.372Z",
+  "generatedAt": "2026-11-29T16:28:12.440Z",
+  "etlVersion": 2,
   "source": {
     "name": "Agenda d'activitats i esdeveniments de la ciutat de Barcelona",
     "dataset": "agenda-diaria",
