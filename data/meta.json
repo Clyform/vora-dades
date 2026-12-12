@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:54:34.783Z",
+  "generatedAt": "2026-12-12T18:29:56.942Z",
   "etlVersion": 2,
   "source": {
     "name": "Agenda d'activitats i esdeveniments de la ciutat de Barcelona",
@@ -10,81 +10,81 @@
   },
   "imagePrefix": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/",
   "counts": {
-    "total": 6033,
+    "total": 6026,
     "recurrent": 3457,
-    "puntual": 2576,
-    "withInscriptionUrl": 4880,
-    "free": 1769,
-    "venues": 324,
-    "withImage": 3635,
-    "venuesWithCover": 193,
-    "fromCentres": 3441
+    "puntual": 2569,
+    "withInscriptionUrl": 4847,
+    "free": 1828,
+    "venues": 322,
+    "withImage": 3586,
+    "venuesWithCover": 190,
+    "fromCentres": 3382
   },
   "barris": [
     {
       "barri": "el Barri Gòtic",
       "district": "Ciutat Vella",
-      "count": 110
+      "count": 113
     },
     {
       "barri": "el Raval",
       "district": "Ciutat Vella",
-      "count": 158
+      "count": 155
     },
     {
       "barri": "la Barceloneta",
       "district": "Ciutat Vella",
-      "count": 113
+      "count": 112
     },
     {
       "barri": "Sant Pere, Santa Caterina i la Ribera",
       "district": "Ciutat Vella",
-      "count": 122
+      "count": 127
     },
     {
       "barri": "el Fort Pienc",
       "district": "Eixample",
-      "count": 127
+      "count": 125
     },
     {
       "barri": "l'Antiga Esquerra de l'Eixample",
       "district": "Eixample",
-      "count": 20
+      "count": 19
     },
     {
       "barri": "la Dreta de l'Eixample",
       "district": "Eixample",
-      "count": 74
+      "count": 71
     },
     {
       "barri": "la Nova Esquerra de l'Eixample",
       "district": "Eixample",
-      "count": 63
+      "count": 61
     },
     {
       "barri": "la Sagrada Família",
       "district": "Eixample",
-      "count": 222
+      "count": 223
     },
     {
       "barri": "Sant Antoni",
       "district": "Eixample",
-      "count": 131
+      "count": 126
     },
     {
       "barri": "el Camp d'en Grassot i Gràcia Nova",
       "district": "Gràcia",
-      "count": 107
+      "count": 104
     },
     {
       "barri": "el Coll",
       "district": "Gràcia",
-      "count": 67
+      "count": 66
     },
     {
       "barri": "la Salut",
       "district": "Gràcia",
-      "count": 6
+      "count": 5
     },
     {
       "barri": "la Vila de Gràcia",
@@ -94,12 +94,12 @@
     {
       "barri": "Vallcarca i els Penitents",
       "district": "Gràcia",
-      "count": 16
+      "count": 15
     },
     {
       "barri": "Can Baró",
       "district": "Horta-Guinardó",
-      "count": 4
+      "count": 3
     },
     {
       "barri": "el Baix Guinardó",
@@ -109,52 +109,52 @@
     {
       "barri": "el Carmel",
       "district": "Horta-Guinardó",
-      "count": 53
+      "count": 52
     },
     {
       "barri": "el Guinardó",
       "district": "Horta-Guinardó",
-      "count": 193
+      "count": 190
     },
     {
       "barri": "Horta",
       "district": "Horta-Guinardó",
-      "count": 88
+      "count": 87
     },
     {
       "barri": "la Font d'en Fargues",
       "district": "Horta-Guinardó",
-      "count": 18
+      "count": 16
     },
     {
       "barri": "la Teixonera",
       "district": "Horta-Guinardó",
-      "count": 94
+      "count": 87
     },
     {
       "barri": "la Vall d'Hebron",
       "district": "Horta-Guinardó",
-      "count": 17
+      "count": 15
     },
     {
       "barri": "Montbau",
       "district": "Horta-Guinardó",
-      "count": 7
+      "count": 6
     },
     {
       "barri": "Sant Genís dels Agudells",
       "district": "Horta-Guinardó",
-      "count": 73
+      "count": 72
     },
     {
       "barri": "la Maternitat i Sant Ramon",
       "district": "Les Corts",
-      "count": 172
+      "count": 171
     },
     {
       "barri": "les Corts",
       "district": "Les Corts",
-      "count": 280
+      "count": 279
     },
     {
       "barri": "Pedralbes",
@@ -174,27 +174,27 @@
     {
       "barri": "Ciutat Meridiana",
       "district": "Nou Barris",
-      "count": 19
+      "count": 17
     },
     {
       "barri": "el Turó de la Peira",
       "district": "Nou Barris",
-      "count": 137
+      "count": 132
     },
     {
       "barri": "la Guineueta",
       "district": "Nou Barris",
-      "count": 12
+      "count": 11
     },
     {
       "barri": "la Prosperitat",
       "district": "Nou Barris",
-      "count": 8
+      "count": 6
     },
     {
       "barri": "la Trinitat Nova",
       "district": "Nou Barris",
-      "count": 10
+      "count": 9
     },
     {
       "barri": "les Roquetes",
@@ -204,12 +204,12 @@
     {
       "barri": "Porta",
       "district": "Nou Barris",
-      "count": 125
+      "count": 146
     },
     {
       "barri": "Torre Baró",
       "district": "Nou Barris",
-      "count": 13
+      "count": 11
     },
     {
       "barri": "Vallbona",
@@ -219,37 +219,37 @@
     {
       "barri": "Verdun",
       "district": "Nou Barris",
-      "count": 6
+      "count": 8
     },
     {
       "barri": "Vilapicina i la Torre Llobeta",
       "district": "Nou Barris",
-      "count": 135
+      "count": 133
     },
     {
       "barri": "Baró de Viver",
       "district": "Sant Andreu",
-      "count": 108
+      "count": 106
     },
     {
       "barri": "el Bon Pastor",
       "district": "Sant Andreu",
-      "count": 59
+      "count": 57
     },
     {
       "barri": "el Congrés i els Indians",
       "district": "Sant Andreu",
-      "count": 75
+      "count": 74
     },
     {
       "barri": "la Sagrera",
       "district": "Sant Andreu",
-      "count": 32
+      "count": 31
     },
     {
       "barri": "la Trinitat Vella",
       "district": "Sant Andreu",
-      "count": 26
+      "count": 25
     },
     {
       "barri": "Navas",
@@ -259,7 +259,7 @@
     {
       "barri": "Sant Andreu",
       "district": "Sant Andreu",
-      "count": 53
+      "count": 51
     },
     {
       "barri": "Diagonal Mar i el Front Marítim del Poblenou",
@@ -269,27 +269,27 @@
     {
       "barri": "el Besòs i el Maresme",
       "district": "Sant Martí",
-      "count": 98
+      "count": 95
     },
     {
       "barri": "el Camp de l'Arpa del Clot",
       "district": "Sant Martí",
-      "count": 17
+      "count": 40
     },
     {
       "barri": "el Clot",
       "district": "Sant Martí",
-      "count": 51
+      "count": 49
     },
     {
       "barri": "el Parc i la Llacuna del Poblenou",
       "district": "Sant Martí",
-      "count": 78
+      "count": 92
     },
     {
       "barri": "el Poblenou",
       "district": "Sant Martí",
-      "count": 140
+      "count": 138
     },
     {
       "barri": "la Verneda i la Pau",
@@ -304,37 +304,37 @@
     {
       "barri": "Sant Martí de Provençals",
       "district": "Sant Martí",
-      "count": 66
+      "count": 64
     },
     {
       "barri": "el Poble-sec",
       "district": "Sants-Montjuïc",
-      "count": 213
+      "count": 244
     },
     {
       "barri": "Hostafrancs",
       "district": "Sants-Montjuïc",
-      "count": 396
+      "count": 394
     },
     {
       "barri": "la Font de la Guatlla",
       "district": "Sants-Montjuïc",
-      "count": 129
+      "count": 128
     },
     {
       "barri": "la Marina de Port",
       "district": "Sants-Montjuïc",
-      "count": 123
+      "count": 116
     },
     {
       "barri": "Sants",
       "district": "Sants-Montjuïc",
-      "count": 67
+      "count": 64
     },
     {
       "barri": "el Putxet i el Farró",
       "district": "Sarrià-Sant Gervasi",
-      "count": 400
+      "count": 390
     },
     {
       "barri": "les Tres Torres",
@@ -349,17 +349,17 @@
     {
       "barri": "Sant Gervasi - la Bonanova",
       "district": "Sarrià-Sant Gervasi",
-      "count": 234
+      "count": 232
     },
     {
       "barri": "Sarrià",
       "district": "Sarrià-Sant Gervasi",
-      "count": 307
+      "count": 303
     },
     {
       "barri": "Vallvidrera, el Tibidabo i les Planes",
       "district": "Sarrià-Sant Gervasi",
-      "count": 194
+      "count": 193
     }
   ],
   "districts": [
@@ -377,89 +377,89 @@
   "networks": [
     {
       "name": "Centre Cívic",
-      "count": 4895
+      "count": 4850
     },
     {
       "name": "Casal de Barri",
-      "count": 357
+      "count": 386
     },
     {
       "name": "Museu i arxiu",
-      "count": 310
+      "count": 311
     },
     {
       "name": "Centre cultural",
-      "count": 241
+      "count": 260
     },
     {
       "name": "Biblioteca",
-      "count": 122
+      "count": 115
     },
     {
       "name": "Casal de Gent Gran",
-      "count": 68
+      "count": 66
     },
     {
       "name": "Espai jove",
-      "count": 40
+      "count": 38
     }
   ],
   "types": [
     {
       "name": "Cursos i tallers",
-      "count": 3524
+      "count": 3526
     },
     {
       "name": "Espectacles i conferències",
-      "count": 673
+      "count": 650
     },
     {
       "name": "Festes populars i diades",
-      "count": 519
+      "count": 525
     },
     {
       "name": "Congressos, conferències i col·loquis",
-      "count": 455
+      "count": 486
     },
     {
       "name": "Exposicions",
-      "count": 392
+      "count": 400
     },
     {
       "name": "Visites, rutes i excursions",
-      "count": 337
+      "count": 348
     },
     {
       "name": "Concerts",
-      "count": 269
+      "count": 272
     },
     {
       "name": "Col·loquis",
-      "count": 195
+      "count": 204
     },
     {
       "name": "Jocs",
-      "count": 175
+      "count": 180
     },
     {
       "name": "Cinema i projeccions circuit no comercial",
-      "count": 134
+      "count": 131
     },
     {
       "name": "Bals folcklòrics",
-      "count": 88
+      "count": 89
     },
     {
       "name": "Itineraris, recorreguts, rutes",
-      "count": 67
+      "count": 64
     },
     {
       "name": "Conferències",
-      "count": 50
+      "count": 59
     },
     {
       "name": "Premis, concursos i gales",
-      "count": 24
+      "count": 25
     },
     {
       "name": "Balls populars",
@@ -479,7 +479,7 @@
     },
     {
       "name": "Cavalcades i rues",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Audicions",
@@ -493,35 +493,31 @@
   "topics": [
     {
       "name": "Tallers Culturals",
-      "count": 2877
+      "count": 2861
     },
     {
       "name": "Espectacles i conferències",
-      "count": 673
+      "count": 650
     },
     {
       "name": "Música",
-      "count": 387
+      "count": 389
     },
     {
       "name": "Lletres i biblioteques",
-      "count": 263
+      "count": 265
     },
     {
       "name": "Música, dansa, teatre, circ",
-      "count": 232
+      "count": 241
     },
     {
       "name": "Idiomes",
-      "count": 221
+      "count": 223
     },
     {
       "name": "Teatre, circ i dansa",
-      "count": 199
-    },
-    {
-      "name": "Teatre",
-      "count": 176
+      "count": 196
     },
     {
       "name": "Expressió",
@@ -529,11 +525,15 @@
     },
     {
       "name": "Cultura general",
+      "count": 175
+    },
+    {
+      "name": "Teatre",
       "count": 174
     },
     {
       "name": "Literatura",
-      "count": 164
+      "count": 166
     },
     {
       "name": "Salut i Benestar",
@@ -541,23 +541,23 @@
     },
     {
       "name": "Dansa",
-      "count": 152
-    },
-    {
-      "name": "Cinema",
-      "count": 141
+      "count": 156
     },
     {
       "name": "Fotografia",
+      "count": 144
+    },
+    {
+      "name": "Cinema",
       "count": 139
     },
     {
       "name": "Salut i Creixement Personal",
-      "count": 137
+      "count": 138
     },
     {
       "name": "Manualitats i artesania",
-      "count": 107
+      "count": 112
     },
     {
       "name": "Salut i Creix. Pers.",
@@ -565,42 +565,42 @@
     },
     {
       "name": "Itineraris",
-      "count": 88
+      "count": 85
     },
     {
       "name": "Cos i moviment",
       "count": 79
     },
     {
-      "name": "Ciències socials",
+      "name": "Recursos",
       "count": 74
     },
     {
-      "name": "Recursos",
-      "count": 74
+      "name": "Ciències socials",
+      "count": 72
+    },
+    {
+      "name": "Pintura",
+      "count": 70
     },
     {
       "name": "Creativitat",
       "count": 68
     },
     {
-      "name": "Pintura",
+      "name": "Arquitectura",
       "count": 67
     },
     {
-      "name": "Arquitectura",
-      "count": 64
-    },
-    {
       "name": "Arts Escèniques",
-      "count": 59
+      "count": 55
     },
     {
       "name": "Expressio Plastica",
       "count": 51
     },
     {
-      "name": "Art i Creativitat",
+      "name": "Esports i expressió corporal",
       "count": 50
     },
     {
@@ -608,8 +608,12 @@
       "count": 50
     },
     {
-      "name": "Esports i expressió corporal",
-      "count": 48
+      "name": "Art i Creativitat",
+      "count": 49
+    },
+    {
+      "name": "Jazz, blues",
+      "count": 43
     },
     {
       "name": "Salut i Activitat Física",
@@ -617,34 +621,30 @@
     },
     {
       "name": "Activitats d'art tèxtil",
-      "count": 42
+      "count": 41
     },
     {
       "name": "Cultura",
-      "count": 42
+      "count": 41
     },
     {
       "name": "Cuina",
-      "count": 42
-    },
-    {
-      "name": "Jazz, blues",
       "count": 41
-    },
-    {
-      "name": "Art tèxtil",
-      "count": 41
-    },
-    {
-      "name": "Arts plàstiques",
-      "count": 40
     },
     {
       "name": "Medi ambient, sostenible, ecologia",
-      "count": 39
+      "count": 40
     },
     {
       "name": "Treballs manuals",
+      "count": 40
+    },
+    {
+      "name": "Art tèxtil",
+      "count": 40
+    },
+    {
+      "name": "Arts plàstiques",
       "count": 39
     },
     {
@@ -656,11 +656,11 @@
       "count": 38
     },
     {
-      "name": "Lleure",
-      "count": 38
+      "name": "Instruments musicals",
+      "count": 37
     },
     {
-      "name": "Instruments musicals",
+      "name": "Lleure",
       "count": 37
     },
     {
@@ -680,15 +680,11 @@
       "count": 35
     },
     {
-      "name": "Disseny",
-      "count": 34
-    },
-    {
       "name": "Medi ambient i ciències naturals",
-      "count": 34
+      "count": 33
     },
     {
-      "name": "Activitats familiars",
+      "name": "Dibuix i pintura",
       "count": 32
     },
     {
@@ -696,19 +692,19 @@
       "count": 32
     },
     {
-      "name": "Dibuix i pintura",
+      "name": "Disseny",
       "count": 31
     },
     {
-      "name": "Solidaritat i sensibilització",
-      "count": 30
+      "name": "Activitats familiars",
+      "count": 31
     },
     {
       "name": "Urbanisme",
       "count": 30
     },
     {
-      "name": "Concerts",
+      "name": "Solidaritat i sensibilització",
       "count": 29
     },
     {
@@ -724,12 +720,12 @@
       "count": 28
     },
     {
-      "name": "Gastronomia",
+      "name": "Concerts",
       "count": 28
     },
     {
-      "name": "Flamenc",
-      "count": 27
+      "name": "Gastronomia",
+      "count": 28
     },
     {
       "name": "Gent Gran",
@@ -744,32 +740,28 @@
       "count": 27
     },
     {
-      "name": "Ciències naturals",
-      "count": 26
-    },
-    {
       "name": "Conferències",
       "count": 26
     },
     {
-      "name": "Art i creació",
+      "name": "Ciències naturals",
       "count": 25
     },
     {
-      "name": "Salut i Esport",
+      "name": "Flamenc",
       "count": 25
+    },
+    {
+      "name": "Circ",
+      "count": 24
+    },
+    {
+      "name": "Art i creació",
+      "count": 24
     },
     {
       "name": "Persones Grans",
       "count": 24
-    },
-    {
-      "name": "Activitats per a infància i famílies",
-      "count": 23
-    },
-    {
-      "name": "Circ",
-      "count": 23
     },
     {
       "name": "Dansa i moviment",
@@ -784,7 +776,15 @@
       "count": 23
     },
     {
+      "name": "Activitats per a infància i famílies",
+      "count": 22
+    },
+    {
       "name": "Gastronomia i alimentació",
+      "count": 22
+    },
+    {
+      "name": "Salut i Esport",
       "count": 22
     },
     {
@@ -792,19 +792,19 @@
       "count": 21
     },
     {
+      "name": "Costura i moda",
+      "count": 21
+    },
+    {
       "name": "Expressió Creativa",
       "count": 21
     },
     {
-      "name": "Activitats generalistes",
+      "name": "Cant coral",
       "count": 21
     },
     {
-      "name": "Costura i moda",
-      "count": 20
-    },
-    {
-      "name": "Cant coral",
+      "name": "Activitats generalistes",
       "count": 19
     },
     {
@@ -812,7 +812,7 @@
       "count": 19
     },
     {
-      "name": "Rock",
+      "name": "Arqueologia",
       "count": 18
     },
     {
@@ -822,10 +822,6 @@
     {
       "name": "Raco Inf. i Juv.",
       "count": 18
-    },
-    {
-      "name": "Arts visuals i plàstiques",
-      "count": 17
     },
     {
       "name": "Art i Disseny",
@@ -844,16 +840,16 @@
       "count": 16
     },
     {
+      "name": "Rock",
+      "count": 16
+    },
+    {
       "name": "Tallers de Voluntaris 2026-2027",
       "count": 16
     },
     {
-      "name": "Pop",
+      "name": "Arts visuals i plàstiques",
       "count": 16
-    },
-    {
-      "name": "Arqueologia",
-      "count": 15
     },
     {
       "name": "Espais setmanals familiars",
@@ -864,11 +860,7 @@
       "count": 15
     },
     {
-      "name": "Òpera",
-      "count": 14
-    },
-    {
-      "name": "Espectacles",
+      "name": "Informàtica, internet i noves tecnologies",
       "count": 14
     },
     {
@@ -892,7 +884,19 @@
       "count": 14
     },
     {
+      "name": "Còmic",
+      "count": 13
+    },
+    {
       "name": "El Mon de la Paraula",
+      "count": 13
+    },
+    {
+      "name": "Cantautors",
+      "count": 13
+    },
+    {
+      "name": "Pop",
       "count": 13
     },
     {
@@ -920,31 +924,11 @@
       "count": 12
     },
     {
-      "name": "Esports",
-      "count": 12
-    },
-    {
-      "name": "Informàtica, internet i noves tecnologies",
-      "count": 12
-    },
-    {
-      "name": "Ciència",
-      "count": 12
-    },
-    {
-      "name": "Arts Escèniques i Balls",
+      "name": "Òpera",
       "count": 12
     },
     {
       "name": "Teatre i recursos teatrals",
-      "count": 12
-    },
-    {
-      "name": "Arts creatives",
-      "count": 12
-    },
-    {
-      "name": "Cantautors",
       "count": 12
     },
     {
@@ -976,7 +960,11 @@
       "count": 11
     },
     {
-      "name": "Còmic",
+      "name": "Arts Escèniques i Balls",
+      "count": 11
+    },
+    {
+      "name": "Arts creatives",
       "count": 11
     },
     {
@@ -996,6 +984,10 @@
       "count": 11
     },
     {
+      "name": "Ciència",
+      "count": 11
+    },
+    {
       "name": "Farinera Art i Creació",
       "count": 11
     },
@@ -1012,11 +1004,11 @@
       "count": 11
     },
     {
-      "name": "Música i cant",
+      "name": "Esports",
       "count": 10
     },
     {
-      "name": "Rumba",
+      "name": "Música i cant",
       "count": 10
     },
     {
@@ -1025,10 +1017,6 @@
     },
     {
       "name": "Salut i Qualitat de Vida",
-      "count": 10
-    },
-    {
-      "name": "Música folklòrica i ètnica",
       "count": 10
     },
     {
@@ -1057,6 +1045,14 @@
     },
     {
       "name": "Fotografia i audiovisual",
+      "count": 9
+    },
+    {
+      "name": "Música folklòrica i ètnica",
+      "count": 9
+    },
+    {
+      "name": "Espectacles",
       "count": 9
     },
     {
@@ -1104,14 +1100,6 @@
       "count": 8
     },
     {
-      "name": "Cant",
-      "count": 8
-    },
-    {
-      "name": "En Família",
-      "count": 8
-    },
-    {
       "name": "Espectacles Adults",
       "count": 8
     },
@@ -1120,7 +1108,15 @@
       "count": 8
     },
     {
+      "name": "Cant",
+      "count": 8
+    },
+    {
       "name": "Cicle Cinema",
+      "count": 8
+    },
+    {
+      "name": "Jardineria",
       "count": 8
     },
     {
@@ -1168,6 +1164,10 @@
       "count": 7
     },
     {
+      "name": "Rumba",
+      "count": 7
+    },
+    {
       "name": "Benestar personal",
       "count": 7
     },
@@ -1176,11 +1176,11 @@
       "count": 7
     },
     {
-      "name": "Jardineria",
+      "name": "Creatius",
       "count": 7
     },
     {
-      "name": "Creatius",
+      "name": "En Família",
       "count": 7
     },
     {
@@ -1200,18 +1200,6 @@
       "count": 7
     },
     {
-      "name": "Guinardó a Escena",
-      "count": 6
-    },
-    {
-      "name": "Música electrònica, techno, dance",
-      "count": 6
-    },
-    {
-      "name": "Càpsules",
-      "count": 6
-    },
-    {
       "name": "Barcelona Districte Cultural",
       "count": 6
     },
@@ -1221,6 +1209,10 @@
     },
     {
       "name": "Cuina i nutrició",
+      "count": 6
+    },
+    {
+      "name": "Música enregistrada, discomòbil, karaoke",
       "count": 6
     },
     {
@@ -1284,6 +1276,10 @@
       "count": 6
     },
     {
+      "name": "Cavalcades i rues",
+      "count": 6
+    },
+    {
       "name": "Ceràmica",
       "count": 5
     },
@@ -1304,7 +1300,15 @@
       "count": 5
     },
     {
+      "name": "Música electrònica, techno, dance",
+      "count": 5
+    },
+    {
       "name": "Audiovisual i fotografia",
+      "count": 5
+    },
+    {
+      "name": "Càpsules",
       "count": 5
     },
     {
@@ -1316,7 +1320,7 @@
       "count": 5
     },
     {
-      "name": "Itineraris Culturals",
+      "name": "Guinardó a Escena",
       "count": 5
     },
     {
@@ -1353,10 +1357,6 @@
     },
     {
       "name": "Aula Ambiental",
-      "count": 5
-    },
-    {
-      "name": "Cavalcades i rues",
       "count": 5
     },
     {
@@ -1404,10 +1404,6 @@
       "count": 4
     },
     {
-      "name": "Música enregistrada, discomòbil, karaoke",
-      "count": 4
-    },
-    {
       "name": "Comunitat Digital",
       "count": 4
     },
@@ -1437,6 +1433,14 @@
     },
     {
       "name": "Música Z",
+      "count": 4
+    },
+    {
+      "name": "Itineraris Culturals",
+      "count": 4
+    },
+    {
+      "name": "Pallassos",
       "count": 4
     },
     {
@@ -1472,19 +1476,7 @@
       "count": 3
     },
     {
-      "name": "Tallers per a Infants, Adolescents i Joves",
-      "count": 3
-    },
-    {
-      "name": "Escena BDC",
-      "count": 3
-    },
-    {
       "name": "Restauració i decoració",
-      "count": 3
-    },
-    {
-      "name": "Tallers de Tardor 26",
       "count": 3
     },
     {
@@ -1584,10 +1576,6 @@
       "count": 3
     },
     {
-      "name": "Pallassos",
-      "count": 3
-    },
-    {
       "name": "Flors d'hivern",
       "count": 3
     },
@@ -1612,15 +1600,11 @@
       "count": 2
     },
     {
-      "name": "Video i DVD",
-      "count": 2
-    },
-    {
       "name": "Murals",
       "count": 2
     },
     {
-      "name": "Activitats Infantils",
+      "name": "Escena BDC",
       "count": 2
     },
     {
@@ -1664,6 +1648,10 @@
       "count": 2
     },
     {
+      "name": "Discjockeys",
+      "count": 2
+    },
+    {
       "name": "Balls de Saló o Balls Tradicionals",
       "count": 2
     },
@@ -1693,6 +1681,10 @@
     },
     {
       "name": "Noves tecnologies i TIC",
+      "count": 2
+    },
+    {
+      "name": "Tallers per a Infants, Adolescents i Joves",
       "count": 2
     },
     {
@@ -1784,19 +1776,11 @@
       "count": 1
     },
     {
-      "name": "Maquetes",
+      "name": "Video i DVD",
       "count": 1
     },
     {
-      "name": "Programa Escena - Barcelona Districte Cultural",
-      "count": 1
-    },
-    {
-      "name": "Escena Barcelona Districte Cultural",
-      "count": 1
-    },
-    {
-      "name": "Barcelona Districte Cultural: ARTS ESCÈNIQUES",
+      "name": "Música antiga",
       "count": 1
     },
     {
@@ -1812,10 +1796,6 @@
       "count": 1
     },
     {
-      "name": "Farinera Monogràfics",
-      "count": 1
-    },
-    {
       "name": "Escena - Barcelona Districte Cultural",
       "count": 1
     },
@@ -1825,6 +1805,10 @@
     },
     {
       "name": "Farinera Familiar",
+      "count": 1
+    },
+    {
+      "name": "Tallers de Tardor 26",
       "count": 1
     },
     {
@@ -1889,10 +1873,6 @@
     },
     {
       "name": "(in)fusión flamenca",
-      "count": 1
-    },
-    {
-      "name": "Discjockeys",
       "count": 1
     },
     {
