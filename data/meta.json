@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:17:26.808Z",
+  "generatedAt": "2026-12-27T10:39:14.678Z",
   "etlVersion": 2,
   "source": {
     "name": "Agenda d'activitats i esdeveniments de la ciutat de Barcelona",
@@ -10,13 +10,13 @@
   },
   "imagePrefix": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/",
   "counts": {
-    "total": 5808,
+    "total": 5807,
     "recurrent": 3171,
-    "puntual": 2637,
+    "puntual": 2636,
     "withInscriptionUrl": 4660,
     "free": 1794,
     "venues": 302,
-    "withImage": 3493,
+    "withImage": 3492,
     "venuesWithCover": 183,
     "fromCentres": 3284
   },
@@ -29,7 +29,7 @@
     {
       "barri": "el Raval",
       "district": "Ciutat Vella",
-      "count": 134
+      "count": 133
     },
     {
       "barri": "la Barceloneta",
@@ -389,7 +389,7 @@
     },
     {
       "name": "Museu i arxiu",
-      "count": 297
+      "count": 296
     },
     {
       "name": "Biblioteca",
@@ -1272,10 +1272,6 @@
       "count": 5
     },
     {
-      "name": "Taller en Família",
-      "count": 5
-    },
-    {
       "name": "Adolescents i Joves",
       "count": 5
     },
@@ -1413,6 +1409,10 @@
     },
     {
       "name": "Farinera Música",
+      "count": 4
+    },
+    {
+      "name": "Taller en Família",
       "count": 4
     },
     {
